@@ -1,0 +1,1 @@
+* ### [The Stack: 3 TB of permissively licensed source code](https://arxiv.org/pdf/2211.15533)
