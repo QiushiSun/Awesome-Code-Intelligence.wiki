@@ -1,2 +1,2 @@
-* ** [NaturalCodeBench: Examining Coding Performance Mismatch on HumanEval and Natural User Prompts](https://arxiv.org/pdf/2405.04520) **
-* ### [DebugBench: Evaluating Debugging Capability of Large Language Models](https://arxiv.org/pdf/2401.04621)
+* [NaturalCodeBench: Examining Coding Performance Mismatch on HumanEval and Natural User Prompts](https://arxiv.org/pdf/2405.04520)
+* [DebugBench: Evaluating Debugging Capability of Large Language Models](https://arxiv.org/pdf/2401.04621)
