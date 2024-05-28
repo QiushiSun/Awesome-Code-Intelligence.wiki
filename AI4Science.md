@@ -18,3 +18,18 @@
 
 ## Biochemistry
 * [Universal chemical programming language for robotic synthesis repeatability](https://www.nature.com/articles/s44160-023-00473-6)
+* [DrugAssist: A Large Language Model for Molecule Optimization](https://arxiv.org/pdf/2401.10334)
+* [Large language models direct automated chemistry laboratory](https://www.nature.com/articles/d41586-023-03790-0)
+* [Chatgpt research group for optimizing the crystallinity of mofs and cofs](https://pubs.acs.org/doi/10.1021/acscentsci.3c01087)
+* [BioCoder: A Benchmark for Bioinformatics Code Generation with Contextual Pragmatic Knowledge](https://arxiv.org/pdf/2308.16458)
+* [ChatGPT-powered Conversational Drug Editing Using Retrieval and Domain Feedback](https://arxiv.org/pdf/2305.18090)
+* [ChemCrow: Augmenting large-language models with chemistry tools](https://arxiv.org/pdf/2304.05376)
+* [Retrieved Sequence Augmentation for Protein Representation Learning](https://www.biorxiv.org/content/10.1101/2023.02.22.529597v3)
+* [Natural language processing models that automate programming will transform chemistry research and teaching](https://arxiv.org/pdf/2108.13360)
+* [Organic synthesis in a modular robotic system driven by a chemical programming language](https://www.science.org/doi/10.1126/science.aav2211)
+
+
+
+
+
+
