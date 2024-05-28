@@ -69,6 +69,19 @@
 * `Draper VDISC` [Automated Vulnerability Detection in Source Code Using Deep Representation Learning](https://arxiv.org/pdf/1807.04320)
 * `NL2Bash` [Deep code comment generation](https://xin-xia.github.io/publication/icpc182.pdf)
 * `DeepCom` [NL2Bash: A Corpus and Semantic Parser for Natural Language Interface to the Linux Operating System](https://arxiv.org/pdf/1802.08979) 
+* `CGD` [VulDeePecker: A Deep Learning-Based System for Vulnerability Detection](https://arxiv.org/pdf/1801.01681)
+* [QuixBugs: a multi-lingual program repair benchmark set based on the quixey challenge](https://jkoppel.github.io/QuixBugs/quixbugs.pdf)
+* `WikiSQL` [Seq2SQL: Generating Structured Queries from Natural Language using Reinforcement Learning](https://arxiv.org/pdf/1709.00103)
+* `CommitGen` [A Neural Architecture for Generating Natural Language Descriptions from Source Code Changes](https://arxiv.org/pdf/1704.04856)
+* [DeepFix: Fixing Common C Language Errors by Deep Learning](https://ojs.aaai.org/index.php/AAAI/article/view/10742/10601)
+* `PY150` [Probabilistic Model for Code with Decision Trees](http://janvitek.org/events/NEU/7580/papers/more-papers/oopsla16-dt.pdf)
+* `CODE-NN` [Summarizing Source Code using a Neural Attention Model](https://sandcat.cs.washington.edu/papers/Iyer-acl-2016.pdf)
+*  `BigCloneBench` [Evaluating clone detection tools with BigCloneBench](https://clones.usask.ca/pubfiles/articles/SvajlenkoEvaluatingToolsICSME2015.pdf)
+* `WikiTQ` [Compositional Semantic Parsing on Semi-Structured Tables](https://arxiv.org/pdf/1508.00305)
+* `POJ-104` [Convolutional Neural Networks over Tree Structures for Programming Language Processing](https://arxiv.org/pdf/1409.5718)
+* [Defects4J: a database of existing faults to enable controlled testing studies for Java programs](https://homes.cs.washington.edu/~rjust/publ/defects4j_issta_2014.pdf)
+* `GitHub Java Corpus` [Mining Source Code Repositories at Massive Scale using Language Modeling](https://homepages.inf.ed.ac.uk/csutton/publications/msr2013.pdf)
+* `ATIS` [Expanding the Scope of the ATIS Task: The ATIS-3 Corpus](https://aclanthology.org/H94-1010.pdf)
 
 
 
